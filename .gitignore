@@ -1,0 +1,19 @@
+# Logs and server output
+*.log
+server.log
+nohup.out
+
+# Cache and temp directories
+cache/
+logs/
+
+# Temporary or old world files
+*.pid
+*.lock
+*.dat_old
+session.lock
+
+# OS / editor files (optional)
+*.swp
+*.DS_Store
+Thumbs.db
